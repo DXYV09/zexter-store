@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZEXTER | Modern Essentials</title>
+    <meta name="description" content="Premium clothing ecommerce storefront for modern essentials." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="launchOverlay" class="launch-overlay" aria-hidden="true">
+      <div class="launch-scene">
+        <div class="launch-orb orb-one"></div>
+        <div class="launch-orb orb-two"></div>
+        <div class="launch-orb orb-three"></div>
+
+        <div class="brand-logo" aria-label="ZEXTER brand logo">
+          <div class="brand-mark">Z</div>
+          <div class="brand-wording">
+            <strong>ZEXTER</strong>
+            <span>modern essentials</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header boutique-header">
+      <div class="container nav-wrap">
+        <button class="menu-button" aria-label="Open navigation">☰</button>
+
+        <div class="brand-block boutique-brand">
+          <span class="brand-name">ZEXTER</span>
+        </div>
+
+        <button id="cartToggle" class="bag-button" aria-label="Shopping bag">
+          <span class="bag-icon">👜</span>
+          <span id="cartCount" class="bag-count">2</span>
+        </button>
+      </div>
+
+      <div class="container cta-wrap">
+        <button class="luxury-cta">SHOP NEW ARRIVALS</button>
+      </div>
+    </header>
+
+    <main class="boutique-main">
+      <div class="container boutique-shell">
+        <aside class="category-panel" aria-label="Categories">
+          <button class="category-card active" type="button" data-category="women">
+            <span class="card-icon">◌</span>
+            <span class="card-title">WOMEN</span>
+            <span class="card-chevron">⌄</span>
+          </button>
+
+          <button class="category-card" type="button" data-category="men">
+            <span class="card-icon">◫</span>
+            <span class="card-title">MEN</span>
+            <span class="card-chevron">⌄</span>
+          </button>
+
+          <button class="category-card" type="button" data-category="accessories">
+            <span class="card-icon">◍</span>
+            <span class="card-title">ACCESSORIES</span>
+            <span class="card-chevron">⌄</span>
+          </button>
+
+          <button class="category-card" type="button" data-category="sale">
+            <span class="card-icon">◐</span>
+            <span class="card-title">SALE</span>
+            <span class="card-chevron">⌄</span>
+          </button>
+        </aside>
+
+        <section class="feature-story reveal">
+          <div class="story-header">
+            <p class="eyebrow">Modern essentials</p>
+            <h1>Tailored for the everyday ritual.</h1>
+          </div>
+
+          <div class="story-image">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=80" alt="Luxury fashion styling" />
+          </div>
+
+          <div class="story-metrics">
+            <div>
+              <strong>48h</strong>
+              <span>dispatch</span>
+            </div>
+            <div>
+              <strong>4.9</strong>
+              <span>client rating</span>
+            </div>
+            <div>
+              <strong>Free</strong>
+              <span>shipping over $120</span>
+            </div>
+          </div>
+
+          <div class="story-floating-stack" aria-hidden="true">
+            <div class="floating-pill pill-one">Soft structure</div>
+            <div class="floating-pill pill-two">New Drop</div>
+            <div class="floating-pill pill-three">Designed to move</div>
+          </div>
+        </section>
+      </div>
+
+      <section class="hero-showcase container reveal" aria-label="Signature drop spotlight">
+        <div class="showcase-copy">
+          <p class="eyebrow">Signature drop</p>
+          <h2>Built to move beautifully through every part of your day.</h2>
+          <p>Luxury basics, layered silhouettes, and effortless pieces designed for the pace of modern life.</p>
+          <div class="hero-actions">
+            <button class="primary-button">Shop the drop</button>
+            <button class="secondary-button">Explore looks</button>
+          </div>
+        </div>
+
+        <div class="showcase-visual" aria-hidden="true">
+          <div class="visual-backdrop"></div>
+          <div class="showcase-card card-main">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80" alt="Model in luxury outerwear" />
+          </div>
+          <div class="showcase-card card-mini mini-left">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80" alt="Minimal outfit closeup" />
+          </div>
+          <div class="showcase-card card-mini mini-right">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=80" alt="Accessory styling detail" />
+          </div>
+          <div class="showcase-badge">New arrival</div>
+        </div>
+      </section>
+
+      <section class="mood-grid container" aria-label="Shop mood filters">
+        <article class="mood-card mood-sunset reveal">
+          <span>Glow up</span>
+          <h3>Sunset tones</h3>
+        </article>
+        <article class="mood-card mood-sky reveal">
+          <span>Fresh edit</span>
+          <h3>Sky blues</h3>
+        </article>
+        <article class="mood-card mood-flora reveal">
+          <span>Soft layers</span>
+          <h3>Garden neutrals</h3>
+        </article>
+      </section>
+
+      <section class="editorial-grid container" aria-label="Brand values">
+        <article class="editorial-feature feature-large">
+          <p class="eyebrow">Made to move</p>
+          <h2>Pieces that feel effortless from morning commute to evening plans.</h2>
+        </article>
+        <article class="editorial-feature">
+          <span>01</span>
+          <h3>Elevated essentials</h3>
+          <p>Designed to work across seasons with a refined, minimal approach.</p>
+        </article>
+        <article class="editorial-feature">
+          <span>02</span>
+          <h3>Timeless function</h3>
+          <p>High-quality fabrics, comfort-first silhouettes, and day-to-night versatility.</p>
+        </article>
+      </section>
+
+      <section class="offers-section container reveal" aria-label="Special offers">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Hot picks</p>
+            <h2>Offers that feel worth it</h2>
+          </div>
+          <a href="#shop">View all drops</a>
+        </div>
+
+        <div class="offers-grid">
+          <article class="offer-card offer-luxury reveal">
+            <div class="offer-topline">
+              <span class="offer-tag">Flash sale</span>
+              <span class="offer-discount">-35%</span>
+            </div>
+            <h3>Weekend edit</h3>
+            <p>Tailored layers, clean essentials, and elevated staples for everyday city wear.</p>
+            <div class="offer-meta">
+              <span>From $59</span>
+              <button class="offer-button">Shop now</button>
+            </div>
+          </article>
+
+          <article class="offer-card offer-contrast reveal">
+            <div class="offer-topline">
+              <span class="offer-tag">Bundle deal</span>
+              <span class="offer-discount">2 for 1</span>
+            </div>
+            <h3>Style the full look</h3>
+            <p>Build a wardrobe with matching essentials that move from commute to dinner.</p>
+            <div class="offer-meta">
+              <span>Mix & match</span>
+              <button class="offer-button">Build set</button>
+            </div>
+          </article>
+
+          <article class="offer-card offer-sunrise reveal">
+            <div class="offer-topline">
+              <span class="offer-tag">Members only</span>
+              <span class="offer-discount">Free ship</span>
+            </div>
+            <h3>New season launch</h3>
+            <p>Fresh silhouettes in warm neutrals, soft tones, and polished everyday textures.</p>
+            <div class="offer-meta">
+              <span>Ends tonight</span>
+              <button class="offer-button">Unlock offer</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="catalog reveal" id="shop">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Best sellers</p>
+              <h2>New arrivals</h2>
+            </div>
+          </div>
+
+          <div class="catalog-toolbar">
+            <div class="filter-group" aria-label="Filter products by category">
+              <button class="filter-btn active" data-filter="all">All</button>
+              <button class="filter-btn" data-filter="outerwear">Outerwear</button>
+              <button class="filter-btn" data-filter="tops">Tops</button>
+              <button class="filter-btn" data-filter="bottoms">Bottoms</button>
+              <button class="filter-btn" data-filter="dresses">Dresses</button>
+              <button class="filter-btn" data-filter="accessories">Accessories</button>
+            </div>
+
+            <label class="sort-wrap" for="sortProducts">
+              <span>Sort</span>
+              <select id="sortProducts">
+                <option value="featured">Featured</option>
+                <option value="low-high">Price: Low to High</option>
+                <option value="high-low">Price: High to Low</option>
+                <option value="name">Name</option>
+              </select>
+            </label>
+          </div>
+
+          <div id="productGrid" class="product-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="editorial-grid container" aria-label="Brand values">
+        <article class="editorial-feature feature-large">
+          <p class="eyebrow">Made to move</p>
+          <h2>Pieces that feel effortless from morning commute to evening plans.</h2>
+        </article>
+        <article class="editorial-feature">
+          <span>01</span>
+          <h3>Elevated essentials</h3>
+          <p>Designed to work across seasons with a refined, minimal approach.</p>
+        </article>
+        <article class="editorial-feature">
+          <span>02</span>
+          <h3>Timeless function</h3>
+          <p>High-quality fabrics, comfort-first silhouettes, and day-to-night versatility.</p>
+        </article>
+      </section>
+
+      <section id="journal" class="journal container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Journal</p>
+            <h2>Style notes</h2>
+          </div>
+          <a href="#">Read the story</a>
+        </div>
+
+        <div class="journal-grid">
+          <article class="journal-card journal-main reveal">
+            <div>
+              <p class="eyebrow">City edit</p>
+              <h3>Simple tailoring for the pace of modern life.</h3>
+            </div>
+          </article>
+          <article class="journal-card reveal">
+            <p class="eyebrow">Materials</p>
+            <h3>Quiet luxury in every finish.</h3>
+          </article>
+          <article class="journal-card reveal">
+            <p class="eyebrow">Wardrobe</p>
+            <h3>Built for layering, balancing, and effortless styling.</h3>
+          </article>
+        </div>
+      </section>
+
+      <section class="promo-banner container reveal">
+        <div>
+          <p class="eyebrow">Members offer</p>
+          <h2>Spend $180 and receive free express shipping.</h2>
+        </div>
+        <button class="primary-button">Join now</button>
+      </section>
+
+      <section id="reviewSection" class="container review-section"></section>
+    </main>
+
+    <div id="productModal" class="product-modal" aria-hidden="true">
+      <div class="modal-backdrop" data-close-modal="true"></div>
+      <div class="modal-shell" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button id="closeProductModal" class="modal-close" aria-label="Close product preview">×</button>
+        <div class="modal-media">
+          <img id="modalImage" src="" alt="" />
+        </div>
+        <div class="modal-content">
+          <div class="modal-kicker" id="modalCategory">Outerwear</div>
+          <h3 id="modalTitle">Product name</h3>
+          <div class="modal-price-row">
+            <span class="modal-price" id="modalPrice">$0</span>
+            <span class="modal-badge" id="modalBadge">New</span>
+          </div>
+          <p id="modalDescription"></p>
+
+          <div class="option-group">
+            <span>Color</span>
+            <div id="modalColors" class="swatch-row"></div>
+          </div>
+
+          <div class="option-group">
+            <span>Size</span>
+            <div id="modalSizes" class="size-row"></div>
+          </div>
+
+          <div class="option-group">
+            <span>Product details</span>
+            <div class="detail-list">
+              <span>Fabric</span>
+              <strong id="detailFabric">Premium weave</strong>
+            </div>
+            <div class="detail-list">
+              <span>Fit</span>
+              <strong id="detailFit">Modern fit</strong>
+            </div>
+          </div>
+
+          <div class="option-group reviews-panel">
+            <span>Reviews</span>
+            <div id="modalReviews" class="review-panel"></div>
+          </div>
+
+          <div class="modal-actions">
+            <button id="modalAddToBag" class="primary-button">Add to bag</button>
+            <button id="modalKeepBrowsing" class="secondary-button">Keep browsing</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <aside id="cartPanel" class="cart-panel" aria-label="Shopping cart panel" aria-hidden="true">
+      <div class="cart-header">
+        <h3>Your bag</h3>
+        <button id="closeCart" class="close-cart" aria-label="Close cart">×</button>
+      </div>
+
+      <div id="cartItems" class="cart-items"></div>
+
+      <div class="cart-summary">
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <strong id="subtotalValue">$0.00</strong>
+        </div>
+        <div class="summary-row">
+          <span>Shipping</span>
+          <strong id="shippingValue">Free</strong>
+        </div>
+        <div class="summary-row total-row">
+          <span>Total</span>
+          <strong id="totalValue">$0.00</strong>
+        </div>
+        <button id="checkoutButton" class="checkout-button">Proceed to checkout</button>
+      </div>
+    </aside>
+
+    <div id="toast" class="toast" aria-live="assertive"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

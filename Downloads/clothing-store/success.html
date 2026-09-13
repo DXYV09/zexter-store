@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payment Successful</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Inter, Arial, sans-serif;
+        background: #f5efe8;
+        color: #1a1a1a;
+        display: grid;
+        place-items: center;
+        min-height: 100vh;
+      }
+      .card {
+        max-width: 540px;
+        width: min(90vw, 540px);
+        background: white;
+        border-radius: 24px;
+        padding: 48px 32px;
+        box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+        text-align: center;
+      }
+      .badge {
+        display: inline-block;
+        padding: 8px 14px;
+        border-radius: 999px;
+        background: #d9f7e8;
+        color: #1d6b48;
+        font-weight: 700;
+        margin-bottom: 20px;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: clamp(2rem, 5vw, 3rem);
+      }
+      p {
+        color: #5a5a5a;
+        line-height: 1.6;
+      }
+      a {
+        display: inline-block;
+        margin-top: 18px;
+        text-decoration: none;
+        background: #1a1a1a;
+        color: white;
+        padding: 14px 22px;
+        border-radius: 999px;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="badge">Payment received</div>
+      <h1>Thanks for your order.</h1>
+      <p>Your payment was successful. A confirmation email and order details will follow shortly.</p>
+      <a href="/">Continue shopping</a>
+    </div>
+  </body>
+</html>
